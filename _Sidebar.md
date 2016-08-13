@@ -1,0 +1,2 @@
+- [FastImage github](https://github.com/fastai/fast-image)
+- [Deep Learning Book](http://www.deeplearningbook.org/)
