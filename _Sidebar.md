@@ -1,2 +1,3 @@
-- [FastImage github](https://github.com/fastai/fast-image)
-- [Deep Learning Book](http://www.deeplearningbook.org/)
+- [fastai library and lessons](https://github.com/fastai/fastai)
+- [Forums](http://forums.fast.ai/)
+- [Part 1 Wiki](http://wiki.fast.ai)
