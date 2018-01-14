@@ -1,4 +1,4 @@
-# Lesson notes
+
 ## Part 1
 
 - [[Lesson 1|]]
